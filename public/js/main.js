@@ -133,7 +133,7 @@
     });
   }
 
-  /* demo form -> email via FormSubmit relay */
+  /* demo form -> email via Web3Forms relay */
   var form = document.querySelector('[data-demo-form]');
   if (form) {
     form.addEventListener('submit', function (e) {
@@ -143,7 +143,7 @@
       if (err) err.style.display = 'none';
       btn.disabled = true;
       btn.textContent = 'Sending…';
-      fetch('https://formsubmit.co/ajax/furixtech.support@gmail.com', {
+      fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: { 'Accept': 'application/json' },
         body: new FormData(form)
