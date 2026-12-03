@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Studio — Furix</title>
+<meta name="description" content="Plan, furnish and style a space in one live 3D scene — floor planning, drag-and-drop catalog, materials and real-time editing.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="nav__logo" href="index.html"><img src="assets/img/logo-dark.png" alt="Furix"></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false"><span></span></button>
+    <ul class="nav__links">
+      <li><a href="design.html">Design</a></li>
+      <li><a href="rendering.html">Rendering</a></li>
+      <li><a href="d2m.html">Manufacture</a></li>
+      <!-- <li><a href="gallery.html">Gallery</a></li> -->
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="btn btn--primary nav__cta" href="contact.html">Book a demo</a>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Design studio</p>
+    <h1 class="page-hero__title">Where every project <em>starts</em>.</h1>
+    <p class="section__lede">Plan, furnish and style a space in one live 3D scene.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+
+    <!-- 1. Floor planning — original SVG mock plan, in the app window -->
+    <div class="feature-block reveal">
+      <div class="feature-block__media">
+        <div class="window glow">
+          <div class="window__bar"><i></i><i></i><i></i><span class="window__title">furix · plan view · apartment-14.fx</span></div>
+          <svg viewBox="0 0 640 420" role="img" aria-label="2D floor plan drawn in Furix" style="display:block;background:#0E0F16">
+            <g stroke="#EDEAE3" stroke-opacity=".85" stroke-width="3" fill="none">
+              <rect x="60" y="50" width="520" height="320"/>
+              <line x1="290" y1="50" x2="290" y2="200"/>
+              <line x1="290" y1="260" x2="290" y2="370"/>
+              <line x1="290" y1="200" x2="430" y2="200"/>
+              <line x1="490" y1="200" x2="580" y2="200"/>
+            </g>
+            <g stroke="#E8A34D" stroke-width="2" fill="none">
+              <path d="M290 200 A60 60 0 0 1 350 260" stroke-dasharray="4 5"/>
+              <line x1="290" y1="200" x2="290" y2="260"/>
+              <path d="M430 200 A60 60 0 0 0 490 260" stroke-dasharray="4 5" transform="translate(0,-60)"/>
+            </g>
+            <g fill="none" stroke="#A39B8F" stroke-width="1.5">
+              <rect x="90" y="80" width="120" height="60" rx="6"/>
+              <rect x="100" y="290" width="150" height="50" rx="4"/>
+              <circle cx="480" cy="300" r="34"/>
+              <rect x="320" y="70" width="230" height="36" rx="3"/>
+            </g>
+            <g font-family="Menlo,monospace" font-size="12" fill="#A39B8F">
+              <text x="140" y="230">LIVING · 24.6 m²</text>
+              <text x="380" y="140">KITCHEN · 12.2 m²</text>
+              <text x="400" y="330">BED · 15.8 m²</text>
+            </g>
+            <g font-family="Menlo,monospace" font-size="11" fill="#E8A34D">
+              <text x="60" y="36">5 240</text>
+              <line x1="110" y1="32" x2="580" y2="32" stroke="#E8A34D" stroke-width="1" stroke-dasharray="2 4"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="feature-block__text">
+        <h3>2D→3D floor planning</h3>
+        <p>Draw walls, doors and windows — or import the plan you already have. One keystroke later you're standing inside it in 3D.</p>
+        <ul class="feature-block__list">
+          <li>Import DXF or image underlays</li>
+          <li>Smart walls, doors and windows</li>
+          <li>True dimensions throughout</li>
+        </ul>
+        <hr class="seam seam--block">
+      </div>
+    </div>
+
+    <!-- 2. Catalog -->
+    <div class="feature-block feature-block--flip reveal">
+      <div class="feature-block__media"><img class="glow" src="assets/img/cataloge.png" alt="Leather sofa placed from the Furix catalog"></div>
+      <div class="feature-block__text">
+        <h3>Drag-and-drop catalog</h3>
+        <p>Furniture, cabinetry and hardware placed live in the scene — and every piece knows what it's made of.</p>
+        <ul class="feature-block__list">
+          <li>120,000-item library</li>
+          <li>Parametric cabinets that resize correctly</li>
+          <li>Your own catalog, ingested</li>
+        </ul>
+        <hr class="seam seam--block">
+      </div>
+    </div>
+
+    <!-- 3. Materials -->
+    <div class="feature-block reveal">
+      <div class="feature-block__media"><img class="glow" src="assets/img/feature-materials.jpg" alt="Bedroom finished in marble and walnut"></div>
+      <div class="feature-block__text">
+        <h3>Materials, finishes &amp; lighting</h3>
+        <p>Swap surfaces and light setups while the client watches. The room answers immediately.</p>
+        <ul class="feature-block__list">
+          <li>Physically-based materials</li>
+          <li>Daylight and artificial presets</li>
+          <li>Finish-level pricing awareness</li>
+        </ul>
+        <hr class="seam seam--block">
+      </div>
+    </div>
+
+    <!-- 4. Real-time editing -->
+    <div class="feature-block feature-block--flip reveal">
+      <div class="feature-block__media"><img class="glow" src="assets/img/feature-editing.jpg" alt="Open-plan living space edited in real time"></div>
+      <div class="feature-block__text">
+        <h3>Real-time 3D editing</h3>
+        <p>Walk the space with the client and change it as they talk. Nothing waits for a revision round.</p>
+        <ul class="feature-block__list">
+          <li>First-person walkthrough</li>
+          <li>Live dimension edits</li>
+          <li>Instant style variants</li>
+        </ul>
+        <hr class="seam seam--block">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="cta-band__bg"><img src="assets/img/cta-dusk.jpg" alt="" aria-hidden="true"></div>
+  <div class="container reveal">
+    <h2>Design one room in Furix. <em>You'll feel it.</em></h2>
+    <hr class="seam">
+    <a class="btn btn--primary" href="contact.html">Book a demo</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="nav__logo" href="index.html"><img src="assets/img/logo-dark.png" alt="Furix"></a>
+        <p>The designer application with a factory underneath.</p>
+      </div>
+      <div><h4>Product</h4><ul>
+        <li><a href="design.html">Design studio</a></li>
+        <li><a href="rendering.html">Rendering &amp; AI</a></li>
+        <li><a href="d2m.html">Manufacture</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul></div>
+      <div><h4>Explore</h4><ul>
+        <!-- <li><a href="gallery.html">Gallery</a></li> -->
+        <li><a href="contact.html">Book a demo</a></li>
+      </ul></div>
+      <div><h4>Company</h4><ul>
+        <li><a href="contact.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="#">Privacy</a></li>
+        <li><a href="#">Terms</a></li>
+      </ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2026 Furix</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
