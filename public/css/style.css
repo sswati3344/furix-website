@@ -104,7 +104,9 @@ h1 em,h2 em{font-style:normal;font-weight:700;color:var(--amber)}
   transition:background .3s ease,border-color .3s ease;
   border-bottom:1px solid transparent;
 }
-.nav--scrolled{background:rgba(11,11,16,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:var(--line)}
+.nav--scrolled{background:rgba(11,11,16,.82);border-color:var(--line)}
+/* blur sits on a pseudo-element: on .nav itself it would become the containing block for the fixed mobile menu */
+.nav--scrolled::before{content:"";position:absolute;inset:0;z-index:-1;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .nav__inner{display:flex;align-items:center;gap:38px;height:72px}
 .nav__logo{display:inline-flex;align-items:center}
 .nav__logo img{height:22px;width:auto;display:block}
@@ -338,6 +340,7 @@ h1 em,h2 em{font-style:normal;font-weight:700;color:var(--amber)}
 .tier h3{font-size:1.15rem;font-family:var(--font-body);font-weight:500}
 .tier__price{font-family:var(--font-display);font-size:2.2rem;font-weight:600;margin:10px 0 2px}
 .tier__price span{font-size:.85rem;color:var(--ink-dim);font-family:var(--font-body)}
+.tier__annual{color:var(--ink-dim);font-size:.86rem}
 .tier__for{color:var(--ink-dim);font-size:.86rem;margin-bottom:18px}
 .tier ul{list-style:none;display:grid;gap:9px;margin-bottom:26px}
 .tier li{display:flex;gap:11px;font-size:.88rem;color:var(--ink-dim);align-items:baseline}
